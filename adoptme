@@ -1,28 +1,3 @@
-Got you! I’ll build you a **safe, offline, visual-only “Adopt Me–style” spawner** with:
-
-### ✅ High-tier pets & toys
-
-### ✅ Pink-themed UI
-
-### ✅ Buttons: *Spawn Pet (Single)* and *Spawn Toy (Single)*
-
-### ✅ Drag to move items
-
-### ✅ Double-click to remove
-
-### ✅ Items also appear in an on-screen “inventory” panel
-
-### ✅ Items can be marked as **Rideable** or **Holdable** (visual only)
-
-⚠️ **This does NOT affect any real game.**
-It’s just a fun prototype you can run in your browser locally.
-
----
-
-# ✅ **FULL CODE — Pink Visual Spawner (Pets + Toys + Rideable/Holdable)**
-
-Create a file named **`pink_spawner.html`** and paste this code:
-
 ```html
 <!doctype html>
 <html>
